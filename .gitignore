@@ -1,0 +1,23 @@
+# ROS 2 Workspace Directories
+build/
+install/
+log/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C/C++ Build Artifacts (just in case they leak out of build/)
+*.o
+*.so
+*.out
+
+# Editor and IDE Files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+.DS_Store
